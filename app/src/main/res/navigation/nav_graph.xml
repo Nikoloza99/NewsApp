@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.newsapp.ui.fragments.HomeFragment"
+        android:label="News App">
+        <action
+            android:id="@+id/action_homeFragment_to_articleDetailFragment"
+            app:destination="@id/articleDetailFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_savedArticlesFragment"
+            app:destination="@id/savedArticlesFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/articleDetailFragment"
+        android:name="com.example.newsapp.ui.fragments.ArticleDetailFragment"
+        android:label="Article Details" />
+
+    <fragment
+        android:id="@+id/savedArticlesFragment"
+        android:name="com.example.newsapp.ui.fragments.SavedArticlesFragment"
+        android:label="Saved Articles">
+        <action
+            android:id="@+id/action_savedArticlesFragment_to_articleDetailFragment"
+            app:destination="@id/articleDetailFragment" />
+    </fragment>
+
+</navigation>
